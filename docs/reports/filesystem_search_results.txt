@@ -1,0 +1,142 @@
+==================================================================
+LIBRAPHOR POD MARKETING PLATFORM - FILESYSTEM SEARCH REPORT
+Search Date: Tue Oct 28 08:37:32 UTC 2025
+==================================================================
+
+### 1. KEYWORD SEARCH RESULTS (libraphor, POD, marketing)
+-------------------------------------------------------------------
+Searching /home/ubuntu/ for relevant files and directories...
+
+[DIRECTORIES]
+
+[FILES]
+/home/ubuntu/Uploads/file 2 _LIBRAPHOR_POD_Marketing system (3).pdf
+/home/ubuntu/Uploads/file 1 _LIBRAPHOR_POD_Marketing system (1).pdf
+/home/ubuntu/Uploads/file 3_LIBRAPHOR_POD_Marketing system.pdf
+
+### 2. GIT REPOSITORIES
+-------------------------------------------------------------------
+No git repositories found
+
+### 3. WEB APPLICATION PROJECTS
+-------------------------------------------------------------------
+[Node.js/React/NextJS Projects - package.json found]
+No Node.js projects found
+
+### 4. RECENTLY MODIFIED CONTENT (Last 24 Hours)
+-------------------------------------------------------------------
+[Directories modified in last 24 hours]
+/home/ubuntu/
+/home/ubuntu/.config
+/home/ubuntu/.config/task-google-chrome
+/home/ubuntu/.config/task-google-chrome/SafetyTips
+/home/ubuntu/.config/task-google-chrome/SafetyTips/3086
+/home/ubuntu/.config/task-google-chrome/SafetyTips/3086/_metadata
+/home/ubuntu/.config/task-google-chrome/Default
+/home/ubuntu/.config/task-google-chrome/Default/Sessions
+/home/ubuntu/.config/task-google-chrome/Default/Local Storage
+/home/ubuntu/.config/task-google-chrome/Default/Local Storage/leveldb
+/home/ubuntu/.config/task-google-chrome/Default/Session Storage
+/home/ubuntu/.config/task-google-chrome/Default/IndexedDB
+/home/ubuntu/.config/task-google-chrome/Default/IndexedDB/https_x.com_0.indexeddb.leveldb
+/home/ubuntu/.config/task-google-chrome/Default/PersistentOriginTrials
+/home/ubuntu/.config/task-google-chrome/Default/ClientCertificates
+/home/ubuntu/.config/task-google-chrome/TrustTokenKeyCommitments
+/home/ubuntu/.config/task-google-chrome/TrustTokenKeyCommitments/2025.9.29.1
+/home/ubuntu/.config/task-google-chrome/TrustTokenKeyCommitments/2025.9.29.1/_metadata
+/home/ubuntu/.config/task-google-chrome/OriginTrials
+/home/ubuntu/.config/task-google-chrome/OriginTrials/1.0.0.19
+/home/ubuntu/.config/task-google-chrome/OriginTrials/1.0.0.19/_metadata
+/home/ubuntu/.config/task-google-chrome/PrivacySandboxAttestationsPreloaded
+/home/ubuntu/.config/task-google-chrome/FirstPartySetsPreloaded
+/home/ubuntu/.config/task-google-chrome/FirstPartySetsPreloaded/2025.7.24.0
+/home/ubuntu/.config/task-google-chrome/FirstPartySetsPreloaded/2025.7.24.0/_metadata
+/home/ubuntu/.config/task-google-chrome/Crowd Deny
+/home/ubuntu/.config/task-google-chrome/Crowd Deny/2025.10.23.60
+/home/ubuntu/.config/task-google-chrome/Crowd Deny/2025.10.23.60/_metadata
+/home/ubuntu/.config/task-google-chrome/Crowd Deny/2025.10.20.61
+/home/ubuntu/.config/task-google-chrome/Crowd Deny/2025.10.20.61/_metadata
+/home/ubuntu/.config/task-google-chrome/SSLErrorAssistant
+/home/ubuntu/.config/task-google-chrome/SSLErrorAssistant/7
+/home/ubuntu/.config/task-google-chrome/SSLErrorAssistant/7/_metadata
+/home/ubuntu/.config/abacus-google-chrome/Default
+/home/ubuntu/.local
+/home/ubuntu/.local/lib
+/home/ubuntu/.local/lib/abacusai
+/home/ubuntu/.local/lib/abacusai/api_class
+
+[Files modified in last 24 hours - excluding system/cache files]
+/home/ubuntu/filesystem_search_results.txt
+
+### 5. UPLOADED PDF FILES ANALYSIS
+-------------------------------------------------------------------
+-rw-r--r-- 1 ubuntu ubuntu 622K Oct 26 15:27 /home/ubuntu/Uploads/file 1 _LIBRAPHOR_POD_Marketing system (1).pdf
+-rw-r--r-- 1 ubuntu ubuntu 2.2M Oct 26 15:22 /home/ubuntu/Uploads/file 2 _LIBRAPHOR_POD_Marketing system (3).pdf
+-rw-r--r-- 1 ubuntu ubuntu 1.6M Oct 26 15:27 /home/ubuntu/Uploads/file 3_LIBRAPHOR_POD_Marketing system.pdf
+
+### 6. COMMON WEB PROJECT INDICATORS
+-------------------------------------------------------------------
+[Directories named 'node_modules']
+
+[Directories named 'src']
+
+[Directories named 'public']
+
+[Directories named 'components']
+
+[Directories named 'pages']
+
+[Directories named 'app']
+
+### 7. GITHUB REPOS DIRECTORY
+-------------------------------------------------------------------
+Directory does not exist: /home/ubuntu/github_repos
+
+### 8. WEB APPLICATION FILES (Recent)
+-------------------------------------------------------------------
+[HTML files modified in last 7 days]
+
+[JSX/TSX files modified in last 7 days]
+
+### 9. PYTHON WEB FRAMEWORKS
+-------------------------------------------------------------------
+[Files containing 'flask' or 'django']
+
+### 10. DIRECTORY STRUCTURE ANALYSIS
+-------------------------------------------------------------------
+[/home/ubuntu/ root level structure]
+drwxr-xr-x 10 ubuntu ubuntu 6.0K Oct 28 08:37 .
+drwxr-xr-x  1 root   root   4.0K Oct 21 07:45 ..
+-rw-r--r--  1 ubuntu ubuntu  122 Oct 28 08:35 .Xdefaults
+-rw-r--r--  1 ubuntu ubuntu  138 Oct 28 08:35 .bashrc
+-rw-r--r--  1 ubuntu ubuntu 4.0K Oct 28 08:35 .chrome_profile_copy.log
+drwxr-xr-x  4 ubuntu ubuntu 6.0K Oct 28 08:35 .config
+drwxr-xr-x  8 ubuntu ubuntu 6.0K Oct 26 15:25 .crawl4ai
+drwxr-xr-x  2 ubuntu ubuntu 6.0K Oct 26 15:25 .external_service_outputs
+drwxr-xr-x  3 ubuntu ubuntu 6.0K Oct 28 08:35 .local
+drwxr-xr-x  3 ubuntu ubuntu 6.0K Oct 26 16:07 .log_backup
+drwxr-xr-x  3 ubuntu ubuntu 6.0K Oct 26 15:25 .npm
+drwxr-xr-x  3 ubuntu ubuntu 6.0K Oct 26 15:25 .npm-global
+-rw-------  1 ubuntu ubuntu   54 Oct 28 08:35 .npmrc
+drwxr-xr-x  2 ubuntu ubuntu 6.0K Oct 26 15:27 Uploads
+-rw-r--r--  1 ubuntu ubuntu 4.7K Oct 28 08:38 filesystem_search_results.txt
+
+### 11. DEPLOYMENT/DOCKER FILES
+-------------------------------------------------------------------
+[Dockerfile/docker-compose files]
+
+[.env files]
+
+### 12. README/DOCUMENTATION FILES
+-------------------------------------------------------------------
+
+### 13. SUMMARY STATISTICS
+==================================================================
+Total git repositories found: 0
+Total Node.js projects (package.json): 0
+HTML files (last 7 days): 0
+JavaScript files (last 7 days): 0
+
+==================================================================
+END OF REPORT
+==================================================================
